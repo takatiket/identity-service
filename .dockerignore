@@ -1,0 +1,11 @@
+target
+keys
+certs
+.env
+.env.*
+!.env.example
+tests
+scripts
+*.md
+Dockerfile
+.dockerignore
